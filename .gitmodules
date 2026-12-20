@@ -1,7 +1,10 @@
 [submodule "man"]
 	path = man
-	url = https://github.com/themartiancompany/tmcsplit-man
+	url = https://github.com/themartiancompany/lur-man
 [submodule "bash"]
 	path = bash
 	url = https://github.com/themartiancompany/fur
 	branch = main
+[submodule "data"]
+	path = data
+	url = https://github.com/themartiancompany/lur-data
