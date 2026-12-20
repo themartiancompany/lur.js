@@ -1,10 +1,11 @@
+<<<<<<< HEAD
 [comment]: <> (SPDX-License-Identifier: AGPL-3.0)
 
 [comment]: <> (-------------------------------------------------------------)
-[comment]: <> (Copyright © 2024, 2025)
-[comment]: <> (            Pellegrino Prevete)
+[comment]: <> (Copyright © 2024, 2025  Pellegrino Prevete)
 [comment]: <> (All rights reserved)
 [comment]: <> (-------------------------------------------------------------)
+
 [comment]: <> (This program is free software: you can redistribute)
 [comment]: <> (it and/or modify it under the terms of the GNU Affero)
 [comment]: <> (General Public License as published by the Free)
@@ -15,93 +16,125 @@
 [comment]: <> (MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the)
 [comment]: <> (GNU Affero General Public License for more details.)
 
-[comment]: <> (You should have received a copy of the GNU Affero General)
-[comment]: <> (Public License along with this program.)
+[comment]: <> (You should have received a copy of the GNU Affero General Public)
+[comment]: <> (License along with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
+# Local User Repository
 
-# The Martian Company's Split (`tmcsplit`)
+<div
+   align="center">
+  <img
+     src="https://raw.githubusercontent.com/themartiancompany/lur-data/9cae32a9f11bcaa0dc02d7c7c0ac6416efdfa214/lurbased.png"
+     width="500"
+     align="center"
+  />
+</div>
 
-[![NPM version](
-  https://img.shields.io/npm/last-update/tmcsplit)](
-    https://npmjs.org/package/tmcsplit)
+The Lur is the local user repository manager of
+the
+[Ur](
+  https://github.com/themartiancompany/lur)
+uncensorable, undeletable, Life and DogeOS user repository
+and app store.
 
-Javascript GNU Split rewrite.
+The Lur depends on
+[aspe](
+  https://github.com/themartiancompany)
+to retrieve universal recipes
+and on
+[reallymakepkg](
+  https://github.com/themartiacompany/reallymakepkg)
+to build them.
 
-Splittable with number of parts or maximum bytes per part.
+The Lur is written using the
+[Crash Bash](
+  https://github.com/themartiancompany/crash-bash)
+library.
 
-It works both in Node.js and in web browsers
-using the
-[Crash Javacript](
-  https://github.com/themartiancompany/crash-js)
-and
-[Split File](
-  https://github.com/themartiancompany/node-split-file)
-modules.
+Being an Ur dependency the Lur is a core component of
+[DogeOS](
+  https://github.com/themartiancompany/dogeos).
 
-### Installation
+### Usage
 
-You can install and save an entry to your `package.json`
-with the following command:
+To build a manually downloaded Ur package
+or to automatically retrieve one,
+run from the directory containing an universal recipe
+user repo:
 
 ```bash
-npm \
-  install \
-    --save \
-    @themartiancompany/tmcsplit
+lur \
+  <ur-package-name>
 ```
 
-You can then run the program with
+## Installation
 
-```bash
-npx \
-  "tmcsplit"
-```
-
-or just with `tmcsplit` if you install
-the program system-wide using npm from this source
-repository or from the
-[NPM Registry](
-  https://www.npmjs.com/package/tmcsplit)
-
-```
-npm \
-  -g \
-  install \
-    "split-file"
-```
-
-or if using GNU make in this repository
+The program in this source repo
+can be installed from source using GNU Make,
 
 ```bash
 make \
   install
 ```
 
-**Note:** You may need admin rights (`sudo`,
-`su -c` or on Windows `Run as administrator`).
+or it can run it directly
 
-or if you install it as a
-[DogeOS](
-  https://github.com/themartiancompany/dogeos)
-package from the
+```bash
+bash \
+  lur/lur
+```
+
+provided dependency are installed.
+Dependency check is performed
+at runtime.
+
+The Lur has been officially published on the
+the uncensorable
 [Ur](
   https://github.com/themartiancompany/ur)
+user repository and application store as
+`lur`.
+The source code is published on the
+[Ethereum Virtual Machine File System](
+  https://github.com/themartiancompany/evmfs)
+so it can't possibly be taken down.
+
+To install it from there just type
 
 ```bash
 ur \
-  tmcsplit
+  lur
 ```
 
-### Documentation
+A censorable HTTP Github mirror of the recipe published there,
+containing a full list of the software dependencies needed to run the
+tools is hosted on
+[lur-ur](
+  https://github.com/themartiancompany/lur-ur).
 
-Upon installation the manual can be accessed with
-`man tmcsplit` but really it's the same as
-GNU Split, so you can also refer to `man split`
-for what is it implemented.
+A censorable binary package has been published on the
+[Fallback User Repository](
+  https://github.com/themartiancompany/fur)
+and it can be installed with
 
-# License
+```bash
+fur \
+  lur
+```
 
-This software by Pellegrino Prevete is released
-under the terms of the GNU Affero General Public License
-version 3.
+Be aware the mirrors could go offline any time as Github and more
+in general all HTTP resources are inherently unstable and censorable.
+
+## License
+
+This program is released by Pellegrino Prevete under the terms
+of the GNU Affero General Public License version 3.
+=======
+# `lur`
+
+universal recipe for [user repo](../themartiancompany/ur).
+
+[PKGBUILD](PKGBUILD)
+[LICENSE](COPYING)
+>>>>>>> 9eece09065e5e38283197705d0e92df864c61797
