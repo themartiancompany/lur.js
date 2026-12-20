@@ -12,7 +12,7 @@
       "https://patreon.com/tallero"
   },
   "man":
-    "./man/tmcsplit.1",
+    "./man/lur.1",
   "files": [
     "AUTHORS.rst",
     "COPYING",
@@ -91,11 +91,11 @@
         "bash/lur" },
   "scripts": {
     "build-fs-worker":
-      "npx webpack --mode 'production' --config 'fs-worker.webpack.config.cjs' --stats-error-details && cp 'fs-worker.js' 'dist/libtmcsplit' && cp 'fs-worker.js' 'dist/tmcsplit'",
+      "npx webpack --mode 'production' --config 'fs-worker.webpack.config.cjs' --stats-error-details && cp 'fs-worker.js' 'dist/liblur' && cp 'fs-worker.js' 'dist/lur'",
     "build-lib":
-      "npx webpack --mode 'production' --config 'libtmcsplit.webpack.config.cjs' --stats-error-details && cp 'libtmcsplit.js' 'dist/libtmcsplit'",
+      "npx webpack --mode 'production' --config 'liblur.webpack.config.cjs' --stats-error-details && cp 'liblur.js' 'dist/liblur'",
     "build-bin":
-      "npx webpack --mode 'production' --config 'webpack.config.cjs' --stats-error-details&& cp 'tmcsplit.js' 'dist/tmcsplit'",
+      "npx webpack --mode 'production' --config 'webpack.config.cjs' --stats-error-details&& cp 'lur.js' 'dist/lur'",
     "build":
       "npm run build-fs-worker && npm run build-lib && npm run build-bin",
     "lint":
@@ -103,7 +103,7 @@
     "publish-npm":
       "npm lint && npm run build && npm publish --access public",
     "start":
-      "npx safely-serve 'dist/tmcsplit'",
+      "npx safely-serve 'dist/lur'",
     "test":
       "echo \"Error: no test specified\" && exit 1"
   }
