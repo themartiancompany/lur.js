@@ -32,7 +32,7 @@ const
       __dirname);
 const
   _input_file_name =
-    `tmcsplit`;
+    `lur`;
 const
   _input_file_path =
     `./${_input_file_name}`;
@@ -99,10 +99,10 @@ module.exports = {
         _path.resolve(
           __dirname,
           'node_modules/path/mod.js'),
-      "split":
+      "lur":
         _path.resolve(
           __dirname,
-          'libtmcsplit'),
+          `lib${_project}`),
       "web-worker":
         _path.resolve(
           __dirname,

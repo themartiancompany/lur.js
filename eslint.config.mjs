@@ -29,7 +29,7 @@ import { defineConfig } from "eslint/config";
 
 const
   _project =
-    "tmcsplit";
+    "lur";
 
 const
   _ignores = [
